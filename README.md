@@ -4,7 +4,8 @@ A Vue 3 web app to manage and browse your self-hosted Plex Media Server. Feature
 
 ![Vue 3](https://img.shields.io/badge/Vue-3-4FC08D?logo=vue.js&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Contributing](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 ---
 
@@ -46,7 +47,7 @@ Game of Thrones S01E01-E03
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/plex-helper.git
+git clone https://github.com/milbar/plex-helper.git
 cd plex-helper
 npm install
 ```
@@ -135,6 +136,13 @@ src/
 
 ---
 
+## Contributing
+
+Contributions, bug reports and feature requests are welcome!
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to get started.
+
+---
+
 ## License
 
-MIT
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
