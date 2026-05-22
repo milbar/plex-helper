@@ -41,3 +41,7 @@ __screenshots__/
 
 # Vite
 *.timestamp-*-*.mjs
+
+# IDE's
+.vscode/
+.idea/
